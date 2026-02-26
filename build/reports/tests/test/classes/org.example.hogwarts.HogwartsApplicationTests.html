@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - HogwartsApplicationTests</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>HogwartsApplicationTests</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/org.example.hogwarts.html">org.example.hogwarts</a> &gt; HogwartsApplicationTests</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">1</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.828s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div class="tab-container">
+<ul class="tabLinks">
+<li>
+<a href="#">Tests</a>
+</li>
+<li>
+<a href="#">Standard output</a>
+</li>
+</ul>
+<div class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">contextLoads()</td>
+<td class="success">0.828s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre id="class-stdout">21:15:03.426 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.example.hogwarts.HogwartsApplicationTests]: HogwartsApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:15:03.670 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.example.hogwarts.HogwartsApplication for test class org.example.hogwarts.HogwartsApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-02-26T21:15:04.194+01:00  INFO 12396 --- [    Test worker] o.e.hogwarts.HogwartsApplicationTests    : Starting HogwartsApplicationTests using Java 17.0.18 with PID 12396 (started by Soluc in C:\2DAM\4.Acceso a Datos\2EVA\UD05MMapeo_objetoRElacional - semana18 testing)
+2026-02-26T21:15:04.196+01:00  INFO 12396 --- [    Test worker] o.e.hogwarts.HogwartsApplicationTests    : The following 1 profile is active: &quot;test&quot;
+2026-02-26T21:15:05.526+01:00  INFO 12396 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-26T21:15:05.669+01:00  INFO 12396 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 114 ms. Found 6 JPA repository interfaces.
+2026-02-26T21:15:06.448+01:00  INFO 12396 --- [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-26T21:15:06.576+01:00  INFO 12396 --- [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-26T21:15:06.665+01:00  INFO 12396 --- [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-26T21:15:07.108+01:00  INFO 12396 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-26T21:15:07.165+01:00  INFO 12396 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-26T21:15:07.399+01:00  INFO 12396 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hogwartstest user=SA
+2026-02-26T21:15:07.407+01:00  INFO 12396 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-26T21:15:07.445+01:00  WARN 12396 --- [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-26T21:15:09.020+01:00  INFO 12396 --- [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists asignatura cascade 
+Hibernate: drop table if exists casa cascade 
+Hibernate: drop table if exists estudiante cascade 
+Hibernate: drop table if exists estudiante_asignatura cascade 
+Hibernate: drop table if exists mascota cascade 
+Hibernate: drop table if exists profesor cascade 
+Hibernate: create table asignatura (obligatoria boolean not null, id_asignatura bigint generated by default as identity, aula varchar(255), nombre varchar(255) not null, primary key (id_asignatura))
+Hibernate: create table casa (id_jefe integer, id_casa bigint generated by default as identity, fantasma varchar(50) not null, fundador varchar(50) not null, nombre varchar(50) not null, primary key (id_casa))
+Hibernate: create table estudiante (anyo_curso integer, fecha_nacimiento date not null, id_casa bigint not null, id_estudiante bigint generated by default as identity, apellido varchar(50) not null, nombre varchar(50) not null, primary key (id_estudiante))
+Hibernate: create table estudiante_asignatura (calificacion float(53), id_asignatura bigint not null, id_estudiante bigint not null, primary key (id_asignatura, id_estudiante))
+Hibernate: create table mascota (id_estudiante bigint not null unique, id_mascota bigint generated by default as identity, especie varchar(255) not null, nombre varchar(255) not null, primary key (id_mascota))
+Hibernate: create table profesor (fecha_inicio date not null, id_profesor integer generated by default as identity, id_asignatura bigint, apellido varchar(255) not null, nombre varchar(255) not null, primary key (id_profesor))
+Hibernate: alter table if exists casa add constraint FKqge295qxry01tcxio9rj3x6h6 foreign key (id_jefe) references profesor
+Hibernate: alter table if exists estudiante add constraint FKpuo4dgnt2vax7gp6s1ef06v7o foreign key (id_casa) references casa
+Hibernate: alter table if exists estudiante_asignatura add constraint FKhcbdprh816o2u8sqmdafy2iyr foreign key (id_asignatura) references asignatura
+Hibernate: alter table if exists estudiante_asignatura add constraint FK6doymdxw9nm6c9ex8rukpcvi3 foreign key (id_estudiante) references estudiante
+Hibernate: alter table if exists mascota add constraint FK1wj3ilprghccltct8bbaqknqm foreign key (id_estudiante) references estudiante
+Hibernate: alter table if exists profesor add constraint FKjbv2h4l0ryqrd3mofxo4o59ho foreign key (id_asignatura) references asignatura
+2026-02-26T21:15:09.135+01:00  INFO 12396 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-26T21:15:10.149+01:00  WARN 12396 --- [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-26T21:15:11.004+01:00  INFO 12396 --- [    Test worker] o.e.hogwarts.HogwartsApplicationTests    : Started HogwartsApplicationTests in 7.133 seconds (process running for 9.026)
+</pre>
+<button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stdout">Copy</button>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="https://www.gradle.org">Gradle 9.2.1</a> at 26 feb 2026, 21:15:12</p>
+</div>
+</div>
+</body>
+</html>
